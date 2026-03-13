@@ -43,6 +43,7 @@ def computer_turn(symbol:str):
 def player_turn(symbol:str):
     print("\n")
     player_choice=int(input("Enter the box position: "))
+    player_choice-=1
     if player_choice in player_choices:
         all_choices[player_choice]=symbol
         computer_choices.remove(player_choice)
