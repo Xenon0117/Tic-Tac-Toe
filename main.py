@@ -12,11 +12,11 @@ def toss(user_data:int)-> str:
     if  (user_data==0 or user_data==1):
         selection=random.randint(0,1)
         if selection==user_data:
-            print("You won the toss")
+            print("Player wins the toss")
             player=sym1
             computer=sym2
         else:
-            print("You Lost the toss")
+            print("Computer wins the toss")
             player=sym2
             computer=sym1
     else:
